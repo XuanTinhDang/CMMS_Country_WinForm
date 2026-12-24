@@ -1,0 +1,788 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{9F4EB6C2-344E-45F0-BC71-E6F0507CE60B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CworkCountry</RootNamespace>
+    <AssemblyName>CworkCountry</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <StartupObject>IAS_Service_Desk.Program</StartupObject>
+    <FileAlignment>512</FileAlignment>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionStrict>Off</OptionStrict>
+    <OptionInfer>On</OptionInfer>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup>
+    <MyType>WindowsForms</MyType>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>CworkCountry.My.MyApplication</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>CMMSICON.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="coreBase, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\coreBase.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.BonusSkins.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Charts.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Dashboard.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Dashboard.v20.1.Win, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.v20.1" />
+    <Reference Include="DevExpress.Data.Desktop.v20.1" />
+    <Reference Include="DevExpress.DataAccess.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DataAccess.v20.1.UI, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Images.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Map.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Mvvm.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.PivotGrid.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Printing.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Sparkline.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Spreadsheet.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.TreeMap.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v20.1" />
+    <Reference Include="DevExpress.Utils.v20.1.UI, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Xpo.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v20.1" />
+    <Reference Include="DevExpress.XtraCharts.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraCharts.v20.1.UI, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v20.1.Wizard, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraEditors.v20.1" />
+    <Reference Include="DevExpress.XtraGauges.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGauges.v20.1.Presets, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGauges.v20.1.Win, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGrid.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraMap.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPivotGrid.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraPrinting.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraRichEdit.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraScheduler.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraScheduler.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraSpreadsheet.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraTreeList.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraTreeMap.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="Spire.License, Version=1.3.8.40, Culture=neutral, PublicKeyToken=b1144360237c8b3f, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\xls.11.1.0\xls.11.1.0\net40\Spire.License.dll</HintPath>
+    </Reference>
+    <Reference Include="Spire.XLS">
+      <HintPath>..\..\xls.11.1.0\xls.11.1.0\net40\Spire.XLS.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Runtime.Serialization.Formatters.Soap" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Input.Manipulations" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="UIAutomationClient" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="UIAutomationTypes" />
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ApplicationEvents.vb" />
+    <Compile Include="Component\Admin\Entity\FrmEmployee_Add.Designer.vb">
+      <DependentUpon>FrmEmployee_Add.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\FrmEmployee_Add.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\FrmEmployee_Edit.Designer.vb">
+      <DependentUpon>FrmEmployee_Edit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\FrmEmployee_Edit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\FrmListEmployee.Designer.vb">
+      <DependentUpon>FrmListEmployee.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\FrmListEmployee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\FrmListForm.Designer.vb">
+      <DependentUpon>FrmListForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\FrmListForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmSystemGroupUser_Add.Designer.vb">
+      <DependentUpon>frmSystemGroupUser_Add.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmSystemGroupUser_Add.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmSystemGroupUser_Edit.Designer.vb">
+      <DependentUpon>frmSystemGroupUser_Edit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmSystemGroupUser_Edit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmSystemUser_Add.Designer.vb">
+      <DependentUpon>frmSystemUser_Add.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmSystemUser_Add.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmSystemUser_Edit.Designer.vb">
+      <DependentUpon>frmSystemUser_Edit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmSystemUser_Edit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmUserRole.Designer.vb">
+      <DependentUpon>frmUserRole.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Admin\Entity\frmUserRole.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\EquipCategory\frmCWEquipCategory.Designer.vb">
+      <DependentUpon>frmCWEquipCategory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\EquipCategory\frmCWEquipCategory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\EquipCategory\frmCWEquipCategory_Edit.Designer.vb">
+      <DependentUpon>frmCWEquipCategory_Edit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\EquipCategory\frmCWEquipCategory_Edit.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\EquipGroup\frmCWEquipGroup.Designer.vb">
+      <DependentUpon>frmCWEquipGroup.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\EquipGroup\frmCWEquipGroup.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\EquipGroup\frmCWEquipGroup_Element.Designer.vb">
+      <DependentUpon>frmCWEquipGroup_Element.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\EquipGroup\frmCWEquipGroup_Element.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\ItemCategory\frmItemCategory.Designer.vb">
+      <DependentUpon>frmItemCategory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\ItemCategory\frmItemCategory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\ItemCategory\frmItemCategory_Add.Designer.vb">
+      <DependentUpon>frmItemCategory_Add.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\ItemCategory\frmItemCategory_Add.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\ItemCategory\frmItemCategory_Update.Designer.vb">
+      <DependentUpon>frmItemCategory_Update.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\ItemCategory\frmItemCategory_Update.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\UOM\frmUOM.Designer.vb">
+      <DependentUpon>frmUOM.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\UOM\frmUOM.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\UOM\frmUOM_Add.Designer.vb">
+      <DependentUpon>frmUOM_Add.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\UOM\frmUOM_Add.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Configure\UOM\frmUOM_Update.Designer.vb">
+      <DependentUpon>frmUOM_Update.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Configure\UOM\frmUOM_Update.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Entity\frmMessageBox.Designer.vb">
+      <DependentUpon>frmMessageBox.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Entity\frmMessageBox.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Entity\frmMessageBoxAutoHide.Designer.vb">
+      <DependentUpon>frmMessageBoxAutoHide.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Entity\frmMessageBoxAutoHide.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Entity\frmMessageUpdate.Designer.vb">
+      <DependentUpon>frmMessageUpdate.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Entity\frmMessageUpdate.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Entity\frmQuestionMessageBox.Designer.vb">
+      <DependentUpon>frmQuestionMessageBox.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Entity\frmQuestionMessageBox.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Entity\frmShowReport.Designer.vb">
+      <DependentUpon>frmShowReport.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Entity\frmShowReport.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Entity\frmWaitForm.Designer.vb">
+      <DependentUpon>frmWaitForm.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Component\Entity\frmWaitForm.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Component\Utilities\CodeUnit.vb" />
+    <Compile Include="Component\Utilities\ConfigInfo.vb" />
+    <Compile Include="Component\Utilities\Dashboard.vb" />
+    <Compile Include="Component\Utilities\GlobalData.vb" />
+    <Compile Include="Component\Utilities\SqlParameter.vb" />
+    <Compile Include="Component\Utilities\SqlQuery.vb" />
+    <Compile Include="Component\Utilities\TranslateLanguage.vb" />
+    <Compile Include="Component\Utilities\Untils.vb" />
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_Delivery.Designer.vb">
+      <DependentUpon>frmDashboard_Drilldown_Delivery.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_Delivery.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_MaintenanceNotification.Designer.vb">
+      <DependentUpon>frmDashboard_Drilldown_MaintenanceNotification.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_MaintenanceNotification.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_Receive.Designer.vb">
+      <DependentUpon>frmDashboard_Drilldown_Receive.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_Receive.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmLookupView_RE.Designer.vb">
+      <DependentUpon>frmLookupView_RE.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmLookupView_RE.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmLookupView_WO.Designer.vb">
+      <DependentUpon>frmLookupView_WO.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmLookupView_WO.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Cwork.Designer.vb">
+      <DependentUpon>frmDashboard_Cwork.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Cwork.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_RE_WO.Designer.vb">
+      <DependentUpon>frmDashboard_Drilldown_RE_WO.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_RE_WO.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_Cost.Designer.vb">
+      <DependentUpon>frmDashboard_Drilldown_Cost.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_Cost.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_EmployeeKPI.Designer.vb">
+      <DependentUpon>frmDashboard_Drilldown_EmployeeKPI.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_EmployeeKPI.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_WO_Ontime.Designer.vb">
+      <DependentUpon>frmDashboard_Drilldown_WO_Ontime.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_WO_Ontime.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_WO_6Month.Designer.vb">
+      <DependentUpon>frmDashboard_Drilldown_WO_6Month.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_WO_6Month.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_RuntimeEquipment.Designer.vb">
+      <DependentUpon>frmDashboard_RuntimeEquipment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_RuntimeEquipment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_RE_6Month.Designer.vb">
+      <DependentUpon>frmDashboard_Drilldown_RE_6Month.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_RE_6Month.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\frmZoomPicture.Designer.vb">
+      <DependentUpon>frmZoomPicture.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\frmZoomPicture.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\MaintenancePlan\frmCW_Report_MaintenancePlanByEachMonth.Designer.vb">
+      <DependentUpon>frmCW_Report_MaintenancePlanByEachMonth.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\MaintenancePlan\frmCW_Report_MaintenancePlanByEachMonth.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\RuntimeEquipment\frmCW_RuntimeEquipment.Designer.vb">
+      <DependentUpon>frmCW_RuntimeEquipment.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\RuntimeEquipment\frmCW_RuntimeEquipment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Cwork\Country\RuntimeEquipment\frmDashboard_CW_LookupRuntimeInMonth.Designer.vb">
+      <DependentUpon>frmDashboard_CW_LookupRuntimeInMonth.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\Country\RuntimeEquipment\frmDashboard_CW_LookupRuntimeInMonth.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmResetPassword.Designer.vb">
+      <DependentUpon>frmResetPassword.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmResetPassword.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\BusinessPartner\frmBusinessPartner.Designer.vb">
+      <DependentUpon>frmBusinessPartner.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\BusinessPartner\frmBusinessPartner.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\BusinessPartner\frmBusinessPartner_Add_Update.Designer.vb">
+      <DependentUpon>frmBusinessPartner_Add_Update.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\BusinessPartner\frmBusinessPartner_Add_Update.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\rptLabelBarCode_Item.designer.vb">
+      <DependentUpon>rptLabelBarCode_Item.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\rptLabelBarCode_Item.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\Stock\FrmShowDialogInventoryDetail.Designer.vb">
+      <DependentUpon>FrmShowDialogInventoryDetail.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\Stock\FrmShowDialogInventoryDetail.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\Stock\FrmSyncDataDiaLog.Designer.vb">
+      <DependentUpon>FrmSyncDataDiaLog.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\Stock\FrmSyncDataDiaLog.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\Stock\FrmSynDataInventory.Designer.vb">
+      <DependentUpon>FrmSynDataInventory.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\Stock\FrmSynDataInventory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\frmItem_Update.Designer.vb">
+      <DependentUpon>frmItem_Update.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\frmItem_Update.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\BusinessPartner\frmLookupBusinessPartner.Designer.vb">
+      <DependentUpon>frmLookupBusinessPartner.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\BusinessPartner\frmLookupBusinessPartner.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\frmItem_Add.Designer.vb">
+      <DependentUpon>frmItem_Add.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\frmItem_Add.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\frmItem.Designer.vb">
+      <DependentUpon>frmItem.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\frmItem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmLogin.Designer.vb">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\frmLookupItem.Designer.vb">
+      <DependentUpon>frmLookupItem.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Inventory\Country\Item\frmLookupItem.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="frmMain.Designer.vb">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <EmbeddedResource Include="Component\Admin\Entity\FrmEmployee_Add.resx">
+      <DependentUpon>FrmEmployee_Add.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Admin\Entity\FrmEmployee_Edit.resx">
+      <DependentUpon>FrmEmployee_Edit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Admin\Entity\FrmListEmployee.resx">
+      <DependentUpon>FrmListEmployee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Admin\Entity\FrmListForm.resx">
+      <DependentUpon>FrmListForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Admin\Entity\frmSystemGroupUser_Add.resx">
+      <DependentUpon>frmSystemGroupUser_Add.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Admin\Entity\frmSystemGroupUser_Edit.resx">
+      <DependentUpon>frmSystemGroupUser_Edit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Admin\Entity\frmSystemUser_Add.resx">
+      <DependentUpon>frmSystemUser_Add.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Admin\Entity\frmSystemUser_Edit.resx">
+      <DependentUpon>frmSystemUser_Edit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Admin\Entity\frmUserRole.resx">
+      <DependentUpon>frmUserRole.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\EquipCategory\frmCWEquipCategory.resx">
+      <DependentUpon>frmCWEquipCategory.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\EquipCategory\frmCWEquipCategory_Edit.resx">
+      <DependentUpon>frmCWEquipCategory_Edit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\EquipGroup\frmCWEquipGroup.resx">
+      <DependentUpon>frmCWEquipGroup.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\EquipGroup\frmCWEquipGroup_Element.resx">
+      <DependentUpon>frmCWEquipGroup_Element.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\ItemCategory\frmItemCategory.resx">
+      <DependentUpon>frmItemCategory.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\ItemCategory\frmItemCategory_Add.resx">
+      <DependentUpon>frmItemCategory_Add.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\ItemCategory\frmItemCategory_Update.resx">
+      <DependentUpon>frmItemCategory_Update.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\UOM\frmUOM.resx">
+      <DependentUpon>frmUOM.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\UOM\frmUOM_Add.resx">
+      <DependentUpon>frmUOM_Add.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Configure\UOM\frmUOM_Update.resx">
+      <DependentUpon>frmUOM_Update.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Entity\frmMessageBox.resx">
+      <DependentUpon>frmMessageBox.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Entity\frmMessageBoxAutoHide.resx">
+      <DependentUpon>frmMessageBoxAutoHide.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Entity\frmMessageUpdate.resx">
+      <DependentUpon>frmMessageUpdate.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Entity\frmQuestionMessageBox.resx">
+      <DependentUpon>frmQuestionMessageBox.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Entity\frmShowReport.resx">
+      <DependentUpon>frmShowReport.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Component\Entity\frmWaitForm.resx">
+      <DependentUpon>frmWaitForm.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_Delivery.resx">
+      <DependentUpon>frmDashboard_Drilldown_Delivery.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_MaintenanceNotification.resx">
+      <DependentUpon>frmDashboard_Drilldown_MaintenanceNotification.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_Receive.resx">
+      <DependentUpon>frmDashboard_Drilldown_Receive.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmLookupView_RE.resx">
+      <DependentUpon>frmLookupView_RE.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmLookupView_WO.resx">
+      <DependentUpon>frmLookupView_WO.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Cwork.resx">
+      <DependentUpon>frmDashboard_Cwork.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_RE_WO.resx">
+      <DependentUpon>frmDashboard_Drilldown_RE_WO.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_Cost.resx">
+      <DependentUpon>frmDashboard_Drilldown_Cost.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_EmployeeKPI.resx">
+      <DependentUpon>frmDashboard_Drilldown_EmployeeKPI.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_WO_Ontime.resx">
+      <DependentUpon>frmDashboard_Drilldown_WO_Ontime.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_WO_6Month.resx">
+      <DependentUpon>frmDashboard_Drilldown_WO_6Month.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_RuntimeEquipment.resx">
+      <DependentUpon>frmDashboard_RuntimeEquipment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\Dashboard\frmDashboard_Drilldown_RE_6Month.resx">
+      <DependentUpon>frmDashboard_Drilldown_RE_6Month.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\frmZoomPicture.resx">
+      <DependentUpon>frmZoomPicture.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\MaintenancePlan\frmCW_Report_MaintenancePlanByEachMonth.resx">
+      <DependentUpon>frmCW_Report_MaintenancePlanByEachMonth.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\RuntimeEquipment\frmCW_RuntimeEquipment.resx">
+      <DependentUpon>frmCW_RuntimeEquipment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Cwork\Country\RuntimeEquipment\frmDashboard_CW_LookupRuntimeInMonth.resx">
+      <DependentUpon>frmDashboard_CW_LookupRuntimeInMonth.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmResetPassword.resx">
+      <DependentUpon>frmResetPassword.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\BusinessPartner\frmBusinessPartner.resx">
+      <DependentUpon>frmBusinessPartner.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\BusinessPartner\frmBusinessPartner_Add_Update.resx">
+      <DependentUpon>frmBusinessPartner_Add_Update.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\Item\rptLabelBarCode_Item.resx">
+      <DependentUpon>rptLabelBarCode_Item.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\Stock\FrmShowDialogInventoryDetail.resx">
+      <DependentUpon>FrmShowDialogInventoryDetail.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\Stock\FrmSyncDataDiaLog.resx">
+      <DependentUpon>FrmSyncDataDiaLog.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\Stock\FrmSynDataInventory.resx">
+      <DependentUpon>FrmSynDataInventory.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\Item\frmItem_Update.resx">
+      <DependentUpon>frmItem_Update.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\BusinessPartner\frmLookupBusinessPartner.resx">
+      <DependentUpon>frmLookupBusinessPartner.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\Item\frmItem_Add.resx">
+      <DependentUpon>frmItem_Add.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\Item\frmItem.resx">
+      <DependentUpon>frmItem.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Inventory\Country\Item\frmLookupItem.resx">
+      <DependentUpon>frmLookupItem.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="frmMain.resx">
+      <DependentUpon>frmMain.vb</DependentUpon>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Controller\Controller.vbproj">
+      <Project>{096d3945-14d2-4e8e-9df6-eb090f28d25c}</Project>
+      <Name>Controller</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Model\Model.vbproj">
+      <Project>{27bd83ca-ba49-4727-b7c7-741784545a59}</Project>
+      <Name>Model</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="CMMSICON.ico" />
+    <None Include="packages.config" />
+    <None Include="Resources\CMMSICON1.png" />
+    <None Include="Resources\CMMSICON.png" />
+    <None Include="Resources\bar-graph.png" />
+    <None Include="Resources\category.png" />
+    <None Include="Resources\menu.png" />
+    <None Include="Resources\categories %281%29.png" />
+    <None Include="Resources\weight.png" />
+    <None Include="Resources\checked %2821%29.png" />
+    <None Include="Resources\check3.png" />
+    <None Include="Resources\mark %281%29.png" />
+    <None Include="Resources\schedule %282%29.png" />
+    <None Include="Resources\CMMSCo.png" />
+    <None Include="Resources\CMMSCountry.png" />
+    <None Include="Resources\english.png" />
+    <None Include="Resources\vietnam %282%29.png" />
+    <None Include="Resources\user %281%29.png" />
+    <None Include="Resources\partner.png" />
+    <None Include="Resources\background---linke-solution.png" />
+    <None Include="Resources\banner.png" />
+    <None Include="Resources\English-Language-Flag-1-icon.png" />
+    <None Include="Resources\Vietnam-Flag-icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.5.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.5.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Excel">
+      <Guid>{00020813-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>9</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

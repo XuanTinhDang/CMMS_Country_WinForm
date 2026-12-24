@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{27BD83CA-BA49-4727-B7C7-741784545A59}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Model</RootNamespace>
+    <AssemblyName>Model</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Model.xml</DocumentationFile>
+    <DefineConstants>_MYFORMS=True</DefineConstants>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Model.xml</DocumentationFile>
+    <DefineConstants>_MYFORMS=True</DefineConstants>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="coreBase, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\coreBase.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\Company\CompanyInfo.vb" />
+    <Compile Include="Admin\Company\CompanyModel.vb" />
+    <Compile Include="Admin\Employee\EmployeeInfo.vb" />
+    <Compile Include="Admin\Otherdatabase\OtherModel.vb" />
+    <Compile Include="Admin\SystemVersion\SystemVersionModel.vb" />
+    <Compile Include="Configure\CWEquipmentGroup\CWEquipmentGroupInfo.vb" />
+    <Compile Include="Configure\CWEquipmentGroup\CWEquipmentGroupModel.vb" />
+    <Compile Include="Configure\EquipmentCategory\CWEquipmentCategoryInfo.vb" />
+    <Compile Include="Configure\EquipmentCategory\CWEquipmentCategoryModel.vb" />
+    <Compile Include="Configure\ItemCategory\ItemCategoryInfo.vb" />
+    <Compile Include="Configure\ItemCategory\ItemCategoryModel.vb" />
+    <Compile Include="Configure\ItemType\ItemTypeInfo.vb" />
+    <Compile Include="Configure\ItemType\ItemTypeModel.vb" />
+    <Compile Include="Configure\ItemType\UnitModel.vb" />
+    <Compile Include="Configure\UOM\UOMInfo.vb" />
+    <Compile Include="Configure\UOM\UOMModel.vb" />
+    <Compile Include="Cwork\CWFactoryModel.vb" />
+    <Compile Include="DataProvider\OtherProvider.vb" />
+    <Compile Include="Inventory\Adjustment\WMSAdjustmentOrderHeaderInfo.vb" />
+    <Compile Include="Inventory\Adjustment\WMSAdjustmentOrderLineInfo.vb" />
+    <Compile Include="Inventory\BusinessPartner\BusinessPartnerInfo.vb" />
+    <Compile Include="Inventory\BusinessPartner\CWBusinessPartnerModel.vb" />
+    <Compile Include="Inventory\Delivery\WMSDeliveryOrderHeaderInfo.vb" />
+    <Compile Include="Inventory\Adjustment\WMSAdjustmentOrderLineModel.vb" />
+    <Compile Include="Inventory\Adjustment\WMSAdjustOrderHeaderModel.vb" />
+    <Compile Include="Inventory\Goods Receipt\WMSReceiveOrderHeaderInfo.vb" />
+    <Compile Include="Inventory\Delivery\WMSDeliveryOrderHeaderModel.vb" />
+    <Compile Include="Inventory\Delivery\WMSDeliveryOrderLineInfo.vb" />
+    <Compile Include="Inventory\Goods Receipt\WMSReceiveOrderLineInfo.vb" />
+    <Compile Include="Inventory\Delivery\WMSDeliveryOrderLineModel.vb" />
+    <Compile Include="Inventory\ItemCostCenter\ItemCostCenterInfo.vb" />
+    <Compile Include="Inventory\ItemCostCenter\ItemCostCenterModel.vb" />
+    <Compile Include="Inventory\WMSValueEntry\WMSStockModel.vb" />
+    <Compile Include="Inventory\WMSValueEntry\WMSValueEntryModel.vb" />
+    <Compile Include="Inventory\Goods Receipt\WMSReceiveOrderLineModel.vb" />
+    <Compile Include="Inventory\Item\ItemInfo.vb" />
+    <Compile Include="Inventory\Goods Receipt\WMSReceiveOrderHeaderModel.vb" />
+    <Compile Include="Admin\No Series\StNoSeriesDetailModel.vb" />
+    <Compile Include="Inventory\Item\ItemModel.vb" />
+    <Compile Include="Cwork\CWLOTO\CWLoToModel.vb" />
+    <Compile Include="Cwork\CWWODetail\CWWODetailModel.vb" />
+    <Compile Include="Cwork\CWWOHeader\CWWOHeaderModel.vb" />
+    <Compile Include="Cwork\CWMaintenancePlan\CWMaintenancePlanModel.vb" />
+    <Compile Include="Cwork\CWMaintenance\CWMaintenanceModel.vb" />
+    <Compile Include="Cwork\CWTicketEmployee\CWTicketEmployeeModel.vb" />
+    <Compile Include="Cwork\CWTicketItem\CWTicketItemModel.vb" />
+    <Compile Include="Cwork\CWStatus\EmployeeModel.vb" />
+    <Compile Include="Cwork\CWStatus\CWStatusModel.vb" />
+    <Compile Include="Cwork\CWEquipmentElement\CWEquipmentElementInfo.vb" />
+    <Compile Include="Cwork\CWEquipmentElement\CWEquipmentElementModel.vb" />
+    <Compile Include="Cwork\CWEquimentAttachFile\CWEquimentAttachFileModel.vb" />
+    <Compile Include="Cwork\CWConfigure\CWConfigureModel.vb" />
+    <Compile Include="Cwork\CWEquipment\CWEquipmentInfo.vb" />
+    <Compile Include="Cwork\CWTicketItem\CWTicketItemInfo.vb" />
+    <Compile Include="Cwork\CWTicket\CWTicketInfo.vb" />
+    <Compile Include="Cwork\CWTicket\CWTicketModel.vb" />
+    <Compile Include="Cwork\CWWODetail\CWWODetailInfo.vb" />
+    <Compile Include="Cwork\CWWOHeader\CWWOHeaderInfo.vb" />
+    <Compile Include="DataProvider\DataProvider.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="Cwork\CWEquipment\CWEquipmentModel.vb" />
+    <Compile Include="Plant\PlantModel.vb" />
+    <Compile Include="System\CodeUnit\CodeUnitModel.vb" />
+    <Compile Include="System\Languages\LanguageInfo.vb" />
+    <Compile Include="System\Languages\LanguageModel.vb" />
+    <Compile Include="System\SqlQuery\SqlQueryModel.vb" />
+    <Compile Include="System\SystemGroupUser\SystemGroupUserModel.vb" />
+    <Compile Include="System\SystemLog\SystemLogInfo.vb" />
+    <Compile Include="System\SystemLog\SystemLogModel.vb" />
+    <Compile Include="System\SystemPermission\SystemPermissionModel.vb" />
+    <Compile Include="System\SystemSetupGrid\SystemSetupGridModel.vb" />
+    <Compile Include="System\SystemUser\SystemUserInfo.vb" />
+    <Compile Include="Service\Project\ProjectModel.vb" />
+    <Compile Include="System\SystemUser\SystemUserModel.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{94E38DFF-614B-4cbd-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Configure\ItemCostCenter\" />
+    <Folder Include="Cwork\CWFactory\" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>
