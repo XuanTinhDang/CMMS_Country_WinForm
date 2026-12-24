@@ -52,8 +52,10 @@ Public Class frmMain
             AddHandler Me.FormClosed, AddressOf Form_Closed
             GlobalData.LANGUAGE = "EN"
 
+
             RibbonControl1.Visible = False
-            'check new version application
+            'check new version application 122121
+            
             If GlobalData.configSystem.AutoUpdate = 1 Then
                 Me.CheckVersion()
             End If
